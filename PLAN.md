@@ -28,11 +28,11 @@
 **Goal:** Gutter markers appear automatically when a heading or list block containing a watched emoji is collapsed, and disappear when expanded.
 
 ### Tasks
-- [ ] Implement `fold-scanner.ts`: iterate `foldedRanges(state)`, scan text of each range for emoji set
-- [ ] Produce a list of `{ line, emoji }` pairs representing active auto-markers
-- [ ] Pass this list into the gutter `markers()` function to render `GutterMarker`s
-- [ ] Wire to a CM6 `ViewPlugin` that reacts to state changes (fold/unfold)
-- [ ] Render marker as small emoji character (CSS-scaled) or colored dot
+- [x] Implement `fold-scanner.ts`: iterate `foldedRanges(state)`, scan text of each range for emoji set
+- [x] Produce a list of `{ line, emoji }` pairs representing active auto-markers
+- [x] Pass this list into the gutter `markers()` function to render `GutterMarker`s
+- [x] Gutter `markers()` re-runs on every state update — no separate ViewPlugin needed for Phase 2
+- [x] Render marker as small emoji character (CSS-scaled)
 - [ ] Test with a note containing emojis in headings and nested lists, collapse/expand
 
 **Exit criteria:** Collapsing a section with an emoji shows a gutter marker; expanding removes it.
@@ -110,4 +110,8 @@ At the end of each working session, update this file:
 - Wrote main.ts (Plugin subclass, registerEditorExtension) and src/gutter.ts (CM6 gutter PoC)
 - `foldedRanges` import from `@codemirror/language` compiles and is called — confirmed accessible
 - `npm install` + `npm run build` succeed cleanly, main.js emitted (2KB)
-- **Next:** Copy plugin folder into Obsidian vault `.obsidian/plugins/margin-markers/` and verify gutter dot appears on line 1
+- Loaded in Obsidian — dot visible on line 1 ✓ (disappears under frontmatter widget, expected)
+- Initialized git repo, initial commit
+- Implemented Phase 2: `src/fold-scanner.ts` (emoji scan over foldedRanges) + rewrote `src/gutter.ts` (EmojiMarker, marker cache)
+- Gutter `markers()` runs on every state update so fold/unfold reactions are automatic — no separate ViewPlugin needed
+- **Next:** Test in Obsidian — collapse headings/lists with emojis and confirm markers appear/disappear
