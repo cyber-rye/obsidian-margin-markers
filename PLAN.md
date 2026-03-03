@@ -16,7 +16,7 @@
 - [x] Configure TypeScript + esbuild
 - [x] Write minimal `manifest.json` and `main.ts`
 - [x] Register a CM6 `gutter()` extension with a static `GutterMarker` on line 1
-- [ ] Load plugin in Obsidian and confirm gutter dot appears
+- [x] Load plugin in Obsidian and confirm gutter dot appears
 - [x] Confirm `foldedRanges` is accessible from CM6 state (compiles cleanly, called in gutter markers())
 
 **Exit criteria:** Plugin loads, gutter dot visible, no console errors.
@@ -33,7 +33,7 @@
 - [x] Pass this list into the gutter `markers()` function to render `GutterMarker`s
 - [x] Gutter `markers()` re-runs on every state update — no separate ViewPlugin needed for Phase 2
 - [x] Render marker as small emoji character (CSS-scaled)
-- [ ] Test with a note containing emojis in headings and nested lists, collapse/expand
+- [x] Test with a note containing emojis in headings and nested lists, collapse/expand
 
 **Exit criteria:** Collapsing a section with an emoji shows a gutter marker; expanding removes it.
 
