@@ -51,6 +51,10 @@ Then copy `main.js`, `manifest.json`, and `styles.css` into your vault's plugin 
 - [ ] Reading mode support
 - [ ] Mobile support
 
+## Support
+
+If this is useful to you: [PayPal](https://paypal.me/cyberrye)
+
 ## License
 
 MIT

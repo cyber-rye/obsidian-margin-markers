@@ -4,7 +4,8 @@
   "version": "0.1.0",
   "minAppVersion": "1.4.0",
   "description": "Gutter markers for collapsed headings and blocks containing attention emojis.",
-  "author": "bryce",
-  "authorUrl": "",
-  "isDesktopOnly": true
+  "author": "cyber-rye",
+  "authorUrl": "https://github.com/cyber-rye",
+  "isDesktopOnly": true,
+  "fundingUrl": "https://paypal.me/cyberrye"
 }
