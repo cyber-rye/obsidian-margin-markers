@@ -2,8 +2,11 @@ import { EditorState } from "@codemirror/state";
 import { foldedRanges } from "@codemirror/language";
 
 export const DEFAULT_EMOJIS = [
-  "⚠️", "🔴", "🟡", "🟠", "🟢", "⭐", "📌", "🚩",
-  "💡", "🔥", "❗", "❓", "✅", "🎯", "💬", "📝",
+  "⭐",
+  // Colored circles in Unicode order (U+26AA–U+1F7E4)
+  "⚪", "⚫", "🔴", "🔵", "🟠", "🟡", "🟢", "🟣", "🟤",
+  // Other attention signals
+  "⚠️", "❗", "❓", "✅", "🚩", "📌", "💡", "🔥", "🎯", "💬", "📝",
 ];
 
 export interface FoldMarker {

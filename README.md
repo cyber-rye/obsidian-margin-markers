@@ -18,7 +18,7 @@ The marker reflects whichever watched emoji appears first inside the folded cont
 
 ## Default emoji set
 
-⚠️ 🔴 🟡 🟠 🟢 ⭐ 📌 🚩 💡 🔥 ❗ ❓ ✅ 🎯 💬 📝
+⭐ ⚪ ⚫ 🔴 🔵 🟠 🟡 🟢 🟣 🟤 ⚠️ ❗ ❓ ✅ 🚩 📌 💡 🔥 🎯 💬 📝
 
 ## Requirements
 
@@ -37,7 +37,7 @@ This plugin is not yet in the Obsidian community plugin registry. To install man
 ## Building from source
 
 ```bash
-git clone https://github.com/your-username/obsidian-margin-markers
+git clone https://github.com/cyber-rye/obsidian-margin-markers
 cd obsidian-margin-markers
 npm install
 npm run build
