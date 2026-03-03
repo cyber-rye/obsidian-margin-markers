@@ -18,7 +18,7 @@ The marker reflects whichever watched emoji appears first inside the folded cont
 
 ## Default emoji set
 
-⭐ ⚪ ⚫ 🔴 🔵 🟠 🟡 🟢 🟣 🟤 ⚠️ ❗ ❓ ✅ 🚩 📌 💡 🔥 🎯 💬 📝
+⭐ 🔴 🟠 🟡 🟢 🔵 🟣 🟤 ⚫ ⚪ ⚠️ ❗ ❓ 🚩 📌 💡 🔥 🎯 ✅ 💬 📝
 
 ## Requirements
 
